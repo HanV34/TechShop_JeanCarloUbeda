@@ -1,6 +1,6 @@
 # TechShop – SC-403 Desarrollo de Aplicaciones Web y Patrones
 
-Tienda en línea desarrollada semana a semana durante el curso SC-403 (Universidad Fidélitas).
+Tienda en línea desarrollada semana a semana durante el curso SC-403.
 
 - **Estudiante:** Jean Carlo Ubeda Bonilla (HanV34)
 - **Tablero Kanban del curso:** https://github.com/users/HanV34/projects/2/views/1
@@ -30,8 +30,6 @@ Tienda en línea desarrollada semana a semana durante el curso SC-403 (Universid
 | 11 | CRUD de usuarios y registro con correo de activación |
 | 12 | Carrito de compras y factura |
 | 13 | Mantenimiento de constantes y asignación de roles |
-
-(No hubo semana 7 en el curso).
 
 ## Cómo ejecutarlo
 
