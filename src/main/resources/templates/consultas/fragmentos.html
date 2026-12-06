@@ -64,10 +64,11 @@
                             </div>
                             <form th:if="${mostrarCarrito}" th:action="@{/carrito/agregar}" th:method="POST" class="d-inline">
                                 <input type="hidden" th:value="${p.idProducto}" name="idProducto"/>
-                                <!-- El carrito llega en una semana posterior; por ahora el botón no envía nada -->
+                                <!-- Semana 12: agrega el producto al carrito con AJAX (addCart en rutinas.js) -->
                                 <button type="button" 
                                         class="btn btn-sm btn-primary" 
-                                        th:disabled="${p.existencias == 0}">
+                                        th:disabled="${p.existencias == 0}"
+                                        onclick="addCart(this.form)">
                                     <i class="fas fa-cart-plus"></i>
                                 </button>
                             </form>

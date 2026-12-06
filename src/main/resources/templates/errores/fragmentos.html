@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <body>
+        <!-- Semana 12: lo usa CarritoController cuando no se puede agregar un producto
+             (por ejemplo, stock insuficiente). Se muestra dentro de #resultBlock. -->
+        <div th:fragment="errorMensaje" class="alert alert-danger py-1 px-2 mb-0" role="alert">
+            <i class="fa-solid fa-triangle-exclamation"></i> [[${errorMensaje}]]
+        </div>
+    </body>
+</html>
