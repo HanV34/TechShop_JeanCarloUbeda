@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:th="http://www.thymeleaf.org">
+    <head th:replace="~{general/fragmentos :: head}"/>
+    <body>
+        <header th:replace="~{general/fragmentos :: header}"/>
+        <div class="row my-5">
+            <div class="col-md-6 offset-md-3">
+                <div class="alert alert-danger text-center" role="alert">
+                    <h3><i class="fas fa-ban"></i> [[#{error}]]</h3>
+                    <p class="mb-3">[[#{error.recurso.acceso}]]</p>
+                    <a th:href="@{/}" class="btn btn-secondary"><i class="fas fa-house"></i> TechShop</a>
+                </div>
+            </div>
+        </div>
+        <footer th:replace="~{general/fragmentos :: footer}"/>
+    </body>
+</html>
