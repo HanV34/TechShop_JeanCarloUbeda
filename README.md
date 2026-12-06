@@ -35,7 +35,7 @@ Tienda en línea desarrollada semana a semana durante el curso SC-403 (Universid
 
 ## Cómo ejecutarlo
 
-1. En MySQL Workbench ejecutar `creaTablas.sql` del curso (crea la base `techshop`) y luego `rutas_adicionales.sql` de este repositorio.
+1. En MySQL Workbench (con `root`) ejecutar `creaTablas.sql` de este repositorio. Crea la base `techshop`, el usuario de conexión y los datos de prueba. Ojo: si la base ya existe, la borra y la vuelve a crear.
 2. Crear `src/main/resources/secretos.properties` (no se sube al repositorio) con:
    ```
    cloudinary.cloud-name=...
