@@ -2,7 +2,6 @@
 
 Tienda en línea desarrollada semana a semana durante el curso SC-403.
 
-- **Estudiante:** Jean Carlo Ubeda Bonilla (HanV34)
 - **Tablero Kanban del curso:** https://github.com/users/HanV34/projects/2/views/1
 
 ## Tecnologías
