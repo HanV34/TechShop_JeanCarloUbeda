@@ -1,4 +1,4 @@
 target/
-src/main/resources/secretos.properties
+src/main/resources/application-local.properties
 nbactions*.xml
 nb-configuration.xml
